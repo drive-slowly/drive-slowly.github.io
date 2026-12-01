@@ -78,3 +78,23 @@ table tbody tr:last-child td {
   font-weight: 700 !important;          /* 글씨 굵게 */
   border-top: 2px solid #475569 !important; /* 윗줄과 구분되는 두꺼운 경계선 */
 }
+
+/* 모바일 우측 상단 햄버거 메뉴 다크 모드 적용 */
+@media screen and (max-width: 600px) {
+  .site-nav {
+    background-color: #161b22 !important;
+    border: 1px solid #30363d !important;
+  }
+
+  .site-nav .page-link {
+    color: #c9d1d9 !important;
+  }
+
+  .site-nav .page-link:hover {
+    color: #58a6ff !important;
+  }
+
+  .site-nav .menu-icon > svg {
+    fill: #c9d1d9 !important;
+  }
+}
