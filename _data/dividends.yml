@@ -390,3 +390,171 @@
   tax_income: 0       # 배당소득세
   tax_local: 0        # 주민세
   net_received: 320     # 세후 배당금
+
+- record_date: "2025-11-30"
+  payment_date: "2026-02-26"
+  ticker: "0030R0"
+  name: "대신밸류리츠"
+  account_type: "일반 위탁"
+  securities: "대신증권"
+  currency: "KRW"
+  shares: 26           #기준일 보유 주식 수
+  distribution_per_share: 73 #주당 배당금
+  dividends: 1901       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 1901     # 세후 배당금 
+
+- record_date: "2026-02-13"
+  payment_date: "2026-02-20"
+  ticker: "497880"
+  name: "RISE 코리아금융고배당"
+  account_type: "ISA"
+  securities: "신한투자증권"
+  currency: "KRW"
+  shares: 119           #기준일 보유 주식 수
+  distribution_per_share: 50 #주당 배당금
+  dividends: 5950       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 5950     # 세후 배당금  
+
+- record_date: "2026-01-30"
+  payment_date: "2026-02-19"
+  ticker: "MS"
+  name: "모건 스탠리"
+  account_type: "일반 위탁"
+  securities: "메리츠증권"
+  currency: "USD"
+  shares: 31           #기준일 보유 주식 수
+  distribution_per_share: 1.00 #주당 배당금
+  dividends: 31.00       # 세전 배당금
+  tax_income: 4.65       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 26.35     # 세후 배당금
+
+- record_date: "2026-01-02"
+  payment_date: "2026-02-10"
+  ticker: "AXP"
+  name: "아메리칸 익스프레스"
+  account_type: "일반 위탁"
+  securities: "키움증권"
+  currency: "USD"
+  shares: 27           #기준일 보유 주식 수
+  distribution_per_share: 0.82 #주당 배당금
+  dividends: 22.14       # 세전 배당금
+  tax_income: 3.32       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 18.82     # 세후 배당금
+
+- record_date: "2026-01-30"
+  payment_date: "2026-02-03"
+  ticker: "379800"
+  name: "KODEX 미국S&P500"
+  account_type: "ISA"
+  securities: "신한투자증권"
+  currency: "KRW"
+  shares: 476           #기준일 보유 주식 수
+  distribution_per_share: 119 #주당 배당금
+  dividends: 56644       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 56644     # 세후 배당금
+
+- record_date: "2026-01-30"
+  payment_date: "2026-02-03"
+  ticker: "787230"
+  name: "KODEX 미국AI전력핵심인프라"
+  account_type: "ISA"
+  securities: "신한투자증권"
+  currency: "KRW"
+  shares: 290           #기준일 보유 주식 수
+  distribution_per_share: 11 #주당 배당금
+  dividends: 3190       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 3190     # 세후 배당금
+
+- record_date: "2026-01-30"
+  payment_date: "2026-02-03"
+  ticker: "499660"
+  name: "TIGER CD금리플러스액티브(합성)"
+  account_type: "일반 위탁"
+  securities: "KB증권"
+  currency: "KRW"
+  shares: 3           #기준일 보유 주식 수
+  distribution_per_share: 2260 #주당 배당금
+  dividends: 6780       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 6780     # 세후 배당금
+
+- record_date: "2026-01-30"
+  payment_date: "2026-02-03"
+  ticker: "499660"
+  name: "TIGER CD금리플러스액티브(합성)"
+  account_type: "일반 위탁"
+  securities: "KB증권"
+  currency: "KRW"
+  shares: 1           #기준일 보유 주식 수
+  distribution_per_share: 2260 #주당 배당금
+  dividends: 2260       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 2260     # 세후 배당금
+
+- record_date: "2026-01-06"
+  payment_date: "2026-02-03"
+  ticker: "JPM"
+  name: "JP모건체이스"
+  account_type: "일반 위탁"
+  securities: "키움증권"
+  currency: "USD"
+  shares: 22           #기준일 보유 주식 수
+  distribution_per_share: 1.5 #주당 배당금
+  dividends: 33.00       # 세전 배당금
+  tax_income: 4.95       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 28.05     # 세후 배당금
+
+- record_date: "2025-12-12"
+  payment_date: "2026-01-06"
+  ticker: "WMT"
+  name: "월마트"
+  account_type: "일반 위탁"
+  securities: "NH투자증권"
+  currency: "USD"
+  shares: 34           #기준일 보유 주식 수
+  distribution_per_share: 0.235 #주당 배당금
+  dividends: 7.99       # 세전 배당금
+  tax_income: 1.20       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 6.79     # 세후 배당금
+
+- record_date: "2025-12-30"
+  payment_date: "2026-01-05"
+  ticker: "0123G0"
+  name: "TIGER 미국AI전력SMR"
+  account_type: "ISA"
+  securities: "신한투자증권"
+  currency: "KRW"
+  shares: 579           #기준일 보유 주식 수
+  distribution_per_share: 4 #주당 배당금
+  dividends: 2316       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 2316     # 세후 배당금
+
+- record_date: "2025-12-30"
+  payment_date: "2026-01-05"
+  ticker: "379780"
+  name: "RISE 미국S&P500"
+  account_type: "ISA"
+  securities: "신한투자증권"
+  currency: "KRW"
+  shares: 1495           #기준일 보유 주식 수
+  distribution_per_share: 77 #주당 배당금
+  dividends: 115115        # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 115115     # 세후 배당금
