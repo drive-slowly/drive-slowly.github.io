@@ -64,10 +64,10 @@ permalink: /dividend/
       {% assign m_usd_int = m_usd_cents | divided_by: 100 %}
       {% assign m_usd_dec = m_usd_cents | modulo: 100 | plus: 100 | slice: 1, 2 %}
 
-      <tr style="background: none !important; border-top: none !important;">
-        <td style="text-align: left; color: inherit !important; background: none !important; font-weight: normal !important;">{{ m }}</td>
-        <td style="text-align: right; color: inherit !important; background: none !important; font-weight: normal !important;">{% if m_usd > 0 %}${{ m_usd_int }}.{{ m_usd_dec }}{% else %}-{% endif %}</td>
-        <td style="text-align: right; color: inherit !important; background: none !important; font-weight: normal !important;">{% if m_krw >= 1000000 %}{{ m_krw | divided_by: 1000000 | floor }},{{ m_krw | modulo: 1000000 | divided_by: 1000 | floor | plus: 1000 | slice: 1, 3 }},{{ m_krw | modulo: 1000 | plus: 1000 | slice: 1, 3 }}원{% elsif m_krw >= 1000 %}{{ m_krw | divided_by: 1000 | floor }},{{ m_krw | modulo: 1000 | plus: 1000 | slice: 1, 3 }}원{% elsif m_krw > 0 %}{{ m_krw }}원{% else %}-{% endif %}</td>
+      <tr style="background: none !important;">
+        <td style="text-align: left; color: inherit !important; background: none !important; font-weight: normal !important; border-top: 1px solid #30363d !important; border-bottom: 1px solid #30363d !important;">{{ m }}</td>
+        <td style="text-align: right; color: inherit !important; background: none !important; font-weight: normal !important; border-top: 1px solid #30363d !important; border-bottom: 1px solid #30363d !important;">{% if m_usd > 0 %}${{ m_usd_int }}.{{ m_usd_dec }}{% else %}-{% endif %}</td>
+        <td style="text-align: right; color: inherit !important; background: none !important; font-weight: normal !important; border-top: 1px solid #30363d !important; border-bottom: 1px solid #30363d !important;">{% if m_krw >= 1000000 %}{{ m_krw | divided_by: 1000000 | floor }},{{ m_krw | modulo: 1000000 | divided_by: 1000 | floor | plus: 1000 | slice: 1, 3 }},{{ m_krw | modulo: 1000 | plus: 1000 | slice: 1, 3 }}원{% elsif m_krw >= 1000 %}{{ m_krw | divided_by: 1000 | floor }},{{ m_krw | modulo: 1000 | plus: 1000 | slice: 1, 3 }}원{% elsif m_krw > 0 %}{{ m_krw }}원{% else %}-{% endif %}</td>
       </tr>
     {% endfor %}
   </tbody>
@@ -92,11 +92,11 @@ permalink: /dividend/
       {% assign row_int = row_cents | divided_by: 100 %}
       {% assign row_dec = row_cents | modulo: 100 | plus: 100 | slice: 1, 2 %}
 
-      <tr style="background: none !important; border-top: none !important;">
-        <td style="text-align: left; color: inherit !important; background: none !important; font-weight: normal !important;">{{ item.payment_date }}</td>
-        <td style="text-align: left; color: inherit !important; background: none !important; font-weight: normal !important;">{{ item.name }}</td>
-        <td style="text-align: left; color: inherit !important; background: none !important; font-weight: normal !important;">{{ item.securities }}</td>
-        <td style="text-align: right; color: inherit !important; background: none !important; font-weight: normal !important;">
+      <tr style="background: none !important;">
+        <td style="text-align: left; color: inherit !important; background: none !important; font-weight: normal !important; border-top: 1px solid #30363d !important; border-bottom: 1px solid #30363d !important;">{{ item.payment_date }}</td>
+        <td style="text-align: left; color: inherit !important; background: none !important; font-weight: normal !important; border-top: 1px solid #30363d !important; border-bottom: 1px solid #30363d !important;">{{ item.name }}</td>
+        <td style="text-align: left; color: inherit !important; background: none !important; font-weight: normal !important; border-top: 1px solid #30363d !important; border-bottom: 1px solid #30363d !important;">{{ item.securities }}</td>
+        <td style="text-align: right; color: inherit !important; background: none !important; font-weight: normal !important; border-top: 1px solid #30363d !important; border-bottom: 1px solid #30363d !important;">
           {% if item.currency == "USD" %}
             <strong>${{ row_int }}.{{ row_dec }}</strong>
           {% else %}
