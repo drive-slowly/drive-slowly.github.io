@@ -927,7 +927,7 @@
   payment_date: "2026-06-26"
   ticker: "001720"
   name: "신영증권"
-  account_type: "일반위탁"
+  account_type: "일반"
   securities: "우리투자증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -941,7 +941,7 @@
   payment_date: "2026-06-26"
   ticker: "001720"
   name: "신영증권"
-  account_type: "일반위탁"
+  account_type: "일반"
   securities: "한화투자증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -955,7 +955,7 @@
   payment_date: "2026-06-26"
   ticker: "001720"
   name: "신영증권"
-  account_type: "일반위탁"
+  account_type: "일반"
   securities: "신한투자증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -969,7 +969,7 @@
   payment_date: "2026-06-26"
   ticker: "001720"
   name: "신영증권"
-  account_type: "일반위탁"
+  account_type: "일반"
   securities: "대신증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -983,7 +983,7 @@
   payment_date: "2026-06-26"
   ticker: "001720"
   name: "신영증권"
-  account_type: "일반위탁"
+  account_type: "일반"
   securities: "토스증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -1067,7 +1067,7 @@
   payment_date: "2026-06-05"
   ticker: "402340"
   name: "SK스퀘어"
-  account_type: "일반위탁"
+  account_type: "일반"
   securities: "KB증권"
   currency: "KRW"
   shares: 14           #기준일 보유 주식 수
@@ -1081,7 +1081,7 @@
   payment_date: "2026-06-05"
   ticker: "402340"
   name: "SK스퀘어"
-  account_type: "일반위탁"
+  account_type: "일반"
   securities: "메리츠증권"
   currency: "KRW"
   shares: 8           #기준일 보유 주식 수
@@ -1095,7 +1095,7 @@
   payment_date: "2026-06-05"
   ticker: "402340"
   name: "SK스퀘어"
-  account_type: "일반위탁"
+  account_type: "일반"
   securities: "KB증권"
   currency: "KRW"
   shares: 2           #기준일 보유 주식 수
