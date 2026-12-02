@@ -117,6 +117,126 @@ permalink: /dividend/
 
 ---
 
+### 📊 월별 배당금 추이 그래프
+
+<div style="position: relative; height: 320px; width: 100%; margin-bottom: 30px; background: #161b22; padding: 15px; border-radius: 8px; border: 1px solid #30363d; box-sizing: border-box;">
+  <canvas id="dividendChart"></canvas>
+</div>
+
+<script src="https://jsdelivr.net"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    {% assign raw_months = "" | split: "" %}
+    {% for item in site.data.dividends %}
+      {% assign ym = item.payment_date | slice: 0, 7 %}
+      {% unless raw_months contains ym %}
+        {% assign raw_months = raw_months | push: ym %}
+      {% endunless %}
+    {% endfor %}
+    {% assign sorted_months = raw_months | sort %}
+
+    const labels = [{% for m in sorted_months %}"{{ m }}"{% unless forloop.last %}, {% endunless %}{% endfor %}];
+    const krwData = [
+      {% for m in sorted_months %}
+        {% assign m_krw = 0 %}
+        {% for item in site.data.dividends %}
+          {% assign ym = item.payment_date | slice: 0, 7 %}
+          {% if ym == m and item.currency != "USD" %}
+            {% assign m_krw = m_krw | plus: item.net_received %}
+          {% endif %}
+        {% endfor %}
+        {{ m_krw }}{% unless forloop.last %}, {% endunless %}
+      {% endfor %}
+    ];
+    const usdData = [
+      {% for m in sorted_months %}
+        {% assign m_usd = 0 %}
+        {% for item in site.data.dividends %}
+          {% assign ym = item.payment_date | slice: 0, 7 %}
+          {% if ym == m and item.currency == "USD" %}
+            {% assign m_usd = m_usd | plus: item.net_received %}
+          {% endif %}
+        {% endfor %}
+        {{ m_usd | round: 2 }}{% unless forloop.last %}, {% endunless %}
+      {% endfor %}
+    ];
+
+    const ctx = document.getElementById('dividendChart').getContext('2d');
+    new Chart(ctx, {
+      type: 'bar',
+      data: {
+        labels: labels,
+        datasets: [
+          {
+            label: '원화 (KRW)',
+            data: krwData,
+            backgroundColor: 'rgba(88, 166, 255, 0.75)',
+            borderColor: '#58a6ff',
+            borderWidth: 1,
+            borderRadius: 4,
+            yAxisID: 'y'
+          },
+          {
+            label: '미화 (USD)',
+            data: usdData,
+            backgroundColor: 'rgba(63, 185, 80, 0.75)',
+            borderColor: '#3fb950',
+            borderWidth: 1,
+            borderRadius: 4,
+            yAxisID: 'y1'
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        interaction: { mode: 'index', intersect: false },
+        plugins: {
+          legend: { labels: { color: '#c9d1d9' } },
+          tooltip: {
+            callbacks: {
+              label: function(context) {
+                let label = context.dataset.label || '';
+                if (label) label += ': ';
+                if (context.dataset.yAxisID === 'y') {
+                  label += context.parsed.y.toLocaleString() + '원';
+                } else {
+                  label += '$' + context.parsed.y.toFixed(2);
+                }
+                return label;
+              }
+            }
+          }
+        },
+        scales: {
+          x: {
+            ticks: { color: '#8b949e' },
+            grid: { color: 'rgba(48, 54, 61, 0.4)' }
+          },
+          y: {
+            type: 'linear',
+            position: 'left',
+            ticks: {
+              color: '#58a6ff',
+              callback: value => value.toLocaleString() + '원'
+            },
+            grid: { color: 'rgba(48, 54, 61, 0.4)' }
+          },
+          y1: {
+            type: 'linear',
+            position: 'right',
+            ticks: {
+              color: '#3fb950',
+              callback: value => '$' + value
+            },
+            grid: { drawOnChartArea: false }
+          }
+        }
+      }
+    });
+  });
+</script>
+---
 ### 4. 전체 수령 내역
 
 <table>
