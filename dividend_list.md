@@ -7,6 +7,8 @@ permalink: /dividend_list/
 지금까지 수령한 세후 실수령액 기준 누적 배당금 수령 목록입니다.
 ### 전체 수령 내역
 
+{% assign td = "color: inherit !important; background: none !important; font-weight: normal !important; border-top: 1px solid #30363d !important; border-bottom: 1px solid #30363d !important;" %}
+
 <table>
   <thead>
     <tr>
@@ -22,7 +24,7 @@ permalink: /dividend_list/
       {% assign r_c = item.net_received | times: 100 | round %}
       <tr style="background: none !important;">
         <td style="text-align: left; {{ td }}">{{ item.payment_date }}</td>
-        <td style="text-align: left; {{ td }}">{% if item.account_type == "General Brokerage" %}일반{% else %}{{ item.account_type }}{% endif %}</td>
+        <td style="text-align: left; {{ td }}">{% if item.account_type == "General Brokerage" %}일반 위탁{% else %}{{ item.account_type }}{% endif %}</td>
         <td style="text-align: left; {{ td }}">{{ item.name }}</td>
         <td style="text-align: left; {{ td }}">{{ item.securities }}</td>
         <td style="text-align: right; {{ td }}">
