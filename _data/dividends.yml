@@ -2,7 +2,7 @@
   payment_date: "2026-12-02"
   ticker: "472150"
   name: "TIGER 배당커버드콜액티브"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "우리투자증권"
   currency: "KRW"
   shares: 261           #기준일 보유 주식 수
@@ -16,7 +16,7 @@
   payment_date: "2026-12-02"
   ticker: "472150"
   name: "TIGER 배당커버드콜액티브"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "DB증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -30,7 +30,7 @@
   payment_date: "2026-11-30"
   ticker: "316140"
   name: "우리금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "NH투자증권"
   currency: "KRW"
   shares: 322           #기준일 보유 주식 수
@@ -44,7 +44,7 @@
   payment_date: "2026-11-30"
   ticker: "316140"
   name: "우리금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "LS증권"
   currency: "KRW"
   shares: 15           #기준일 보유 주식 수
@@ -58,7 +58,7 @@
   payment_date: "2026-11-30"
   ticker: "316140"
   name: "우리금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "키움증권"
   currency: "KRW"
   shares: 4           #기준일 보유 주식 수
@@ -72,7 +72,7 @@
   payment_date: "2026-11-30"
   ticker: "316140"
   name: "우리금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "키움증권"
   currency: "KRW"
   shares: 0.081           #기준일 보유 주식 수
@@ -86,7 +86,7 @@
   payment_date: "2026-11-30"
   ticker: "316140"
   name: "우리금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "우리투자증권"
   currency: "KRW"
   shares: 3           #기준일 보유 주식 수
@@ -100,7 +100,7 @@
   payment_date: "2026-11-30"
   ticker: "316140"
   name: "우리금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -114,7 +114,7 @@
   payment_date: "2026-11-27"
   ticker: "055550"
   name: "신한지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "SK증권"
   currency: "KRW"
   shares: 5           #기준일 보유 주식 수
@@ -128,7 +128,7 @@
   payment_date: "2026-11-27"
   ticker: "055550"
   name: "신한지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -142,7 +142,7 @@
   payment_date: "2026-11-27"
   ticker: "055550"
   name: "신한지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "삼성증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -156,7 +156,7 @@
   payment_date: "2026-11-27"
   ticker: "105560"
   name: "KB금융"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "SK증권"
   currency: "KRW"
   shares: 4           #기준일 보유 주식 수
@@ -170,7 +170,7 @@
   payment_date: "2026-11-27"
   ticker: "105560"
   name: "KB금융"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "SK증권"
   currency: "KRW"
   shares: 4           #기준일 보유 주식 수
@@ -184,7 +184,7 @@
   payment_date: "2026-11-27"
   ticker: "105560"
   name: "KB금융"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -198,7 +198,7 @@
   payment_date: "2026-11-25"
   ticker: "138930"
   name: "BNK금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "SK증권"
   currency: "KRW"
   shares: 37           #기준일 보유 주식 수
@@ -212,7 +212,7 @@
   payment_date: "2026-11-25"
   ticker: "138930"
   name: "BNK금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "하나증권"
   currency: "KRW"
   shares: 24           #기준일 보유 주식 수
@@ -226,7 +226,7 @@
   payment_date: "2026-11-25"
   ticker: "138930"
   name: "BNK금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "키움증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -240,7 +240,7 @@
   payment_date: "2026-11-25"
   ticker: "138930"
   name: "BNK금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "키움증권"
   currency: "KRW"
   shares: 0.02           #기준일 보유 주식 수
@@ -254,7 +254,7 @@
   payment_date: "2026-11-25"
   ticker: "138930"
   name: "BNK금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -269,7 +269,7 @@
   payment_date: "2026-11-20"
   ticker: "086790"
   name: "하나금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -283,7 +283,7 @@
   payment_date: "2026-11-20"
   ticker: "086790"
   name: "하나금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "SK증권"
   currency: "KRW"
   shares: 5           #기준일 보유 주식 수
@@ -297,7 +297,7 @@
   payment_date: "2026-11-17"
   ticker: "0094M0"
   name: "RISE 코리아밸류업위클리고정커버드콜"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "우리투자증권"
   currency: "KRW"
   shares: 306           #기준일 보유 주식 수
@@ -311,7 +311,7 @@
   payment_date: "2026-11-17"
   ticker: "0094M0"
   name: "RISE 코리아밸류업위클리고정커버드콜"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "KB증권"
   currency: "KRW"
   shares: 76           #기준일 보유 주식 수
@@ -339,7 +339,7 @@
   payment_date: "2026-11-11"
   ticker: "AXP"
   name: "아메리칸 익스프레스"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "메리츠증권"
   currency: "USD"
   shares: 32           #기준일 보유 주식 수
@@ -367,7 +367,7 @@
   payment_date: "2026-11-03"
   ticker: "472150"
   name: "TIGER 배당커버드콜액티브"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "우리투자증권"
   currency: "KRW"
   shares: 261           #기준일 보유 주식 수
@@ -395,7 +395,7 @@
   payment_date: "2026-10-19"
   ticker: "0094M0"
   name: "RISE 코리아밸류업위클리고정커버드콜"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "KB증권"
   currency: "KRW"
   shares: 291           #기준일 보유 주식 수
@@ -423,7 +423,7 @@
   payment_date: "2026-10-02"
   ticker: "472150"
   name: "TIGER 배당커버드콜액티브"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "우리투자증권"
   currency: "KRW"
   shares: 180           #기준일 보유 주식 수
@@ -451,7 +451,7 @@
   payment_date: "2026-09-29"
   ticker: "SCHD"
   name: "Schwab 미국 배당주 ETF"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "신한투자증권"
   currency: "USD"
   shares: 0.03           #기준일 보유 주식 수
@@ -465,7 +465,7 @@
   payment_date: "2026-09-28"
   ticker: "VNQ"
   name: "Vanguard 부동산 ETF"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "신한투자증권"
   currency: "USD"
   shares: 0.01           #기준일 보유 주식 수
@@ -479,7 +479,7 @@
   payment_date: "2026-09-28"
   ticker: "SPYD"
   name: "SPDR Portfolio S&P 500 고배당 ETF"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "신한투자증권"
   currency: "USD"
   shares: 0.04           #기준일 보유 주식 수
@@ -493,7 +493,7 @@
   payment_date: "2026-09-23"
   ticker: "SPYG"
   name: "SPDR Portfolio S&P 500 성장 ETF"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "메리츠증권"
   currency: "USD"
   shares: 43           #기준일 보유 주식 수
@@ -507,7 +507,7 @@
   payment_date: "2026-09-17"
   ticker: "0094M0"
   name: "RISE 코리아밸류업위클리고정커버드콜"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "우리투자증권"
   currency: "KRW"
   shares: 91           #기준일 보유 주식 수
@@ -521,7 +521,7 @@
   payment_date: "2026-09-16"
   ticker: "SPYM"
   name: "SPDR Portfolio S&P 500 ETF"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "메리츠증권"
   currency: "USD"
   shares: 185           #기준일 보유 주식 수
@@ -577,7 +577,7 @@
   payment_date: "2026-08-31"
   ticker: "C"
   name: "씨티그룹"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "메리츠증권"
   currency: "USD"
   shares: 22           #기준일 보유 주식 수
@@ -591,7 +591,7 @@
   payment_date: "2026-08-31"
   ticker: "316140"
   name: "우리금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "KB증권"
   currency: "KRW"
   shares: 255           #기준일 보유 주식 수
@@ -605,7 +605,7 @@
   payment_date: "2026-08-31"
   ticker: "316140"
   name: "우리금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "LS증권"
   currency: "KRW"
   shares: 13           #기준일 보유 주식 수
@@ -619,7 +619,7 @@
   payment_date: "2026-08-31"
   ticker: "316140"
   name: "우리금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "키움증권"
   currency: "KRW"
   shares: 4           #기준일 보유 주식 수
@@ -633,7 +633,7 @@
   payment_date: "2026-08-31"
   ticker: "316140"
   name: "우리금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "키움증권"
   currency: "KRW"
   shares: 0.02           #기준일 보유 주식 수
@@ -647,7 +647,7 @@
   payment_date: "2026-08-31"
   ticker: "316140"
   name: "우리금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "우리투자증권"
   currency: "KRW"
   shares: 3           #기준일 보유 주식 수
@@ -661,7 +661,7 @@
   payment_date: "2026-08-31"
   ticker: "316140"
   name: "우리금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -675,7 +675,7 @@
   payment_date: "2026-08-28"
   ticker: "055550"
   name: "신한지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "SK증권"
   currency: "KRW"
   shares: 4           #기준일 보유 주식 수
@@ -689,7 +689,7 @@
   payment_date: "2026-08-28"
   ticker: "055550"
   name: "신한지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -703,7 +703,7 @@
   payment_date: "2026-08-28"
   ticker: "024110"
   name: "기업은행"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -717,7 +717,7 @@
   payment_date: "2026-08-27"
   ticker: "138930"
   name: "BNK금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "SK증권"
   currency: "KRW"
   shares: 34           #기준일 보유 주식 수
@@ -731,7 +731,7 @@
   payment_date: "2026-08-27"
   ticker: "138930"
   name: "BNK금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "하나증권"
   currency: "KRW"
   shares: 18           #기준일 보유 주식 수
@@ -745,7 +745,7 @@
   payment_date: "2026-08-27"
   ticker: "138930"
   name: "BNK금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -759,7 +759,7 @@
   payment_date: "2026-08-27"
   ticker: "138930"
   name: "BNK금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "키움증권"
   currency: "KRW"
   shares: 0.61           #기준일 보유 주식 수
@@ -773,7 +773,7 @@
   payment_date: "2026-08-21"
   ticker: "105560"
   name: "KB금융"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "SK증권"
   currency: "KRW"
   shares: 6           #기준일 보유 주식 수
@@ -787,7 +787,7 @@
   payment_date: "2026-08-21"
   ticker: "105560"
   name: "KB금융"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -801,7 +801,7 @@
   payment_date: "2026-08-21"
   ticker: "086790"
   name: "하나금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "SK증권"
   currency: "KRW"
   shares: 4           #기준일 보유 주식 수
@@ -815,7 +815,7 @@
   payment_date: "2026-08-21"
   ticker: "086790"
   name: "하나금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -843,7 +843,7 @@
   payment_date: "2026-08-11"
   ticker: "AXP"
   name: "아메리칸 익스프레스"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "메리츠증권"
   currency: "USD"
   shares: 32           #기준일 보유 주식 수
@@ -871,7 +871,7 @@
   payment_date: "2026-08-04"
   ticker: "0190G0"
   name: "KODEX 반도체타겟위클리커버드콜"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "유진투자증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -899,7 +899,7 @@
   payment_date: "2026-06-30"
   ticker: "SCHD"
   name: "Schwab 미국 배당주 ETF"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "신한투자증권"
   currency: "USD"
   shares: 0.03           #기준일 보유 주식 수
@@ -913,7 +913,7 @@
   payment_date: "2026-06-29"
   ticker: "VNQ"
   name: "Vanguard 부동산 ETF"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "신한투자증권"
   currency: "USD"
   shares: 0.01           #기준일 보유 주식 수
@@ -997,7 +997,7 @@
   payment_date: "2026-06-25"
   ticker: "SPYD"
   name: "SPDR Portfolio S&P 500 고배당 ETF"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "신한투자증권"
   currency: "USD"
   shares: 0.04           #기준일 보유 주식 수
@@ -1011,7 +1011,7 @@
   payment_date: "2026-06-24"
   ticker: "SPYG"
   name: "SPDR Portfolio S&P 500 성장 ETF"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "메리츠증권"
   currency: "USD"
   shares: 43           #기준일 보유 주식 수
@@ -1025,7 +1025,7 @@
   payment_date: "2026-06-17"
   ticker: "SPYM"
   name: "SPDR Portfolio S&P 500 ETF"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "메리츠증권"
   currency: "USD"
   shares: 181           #기준일 보유 주식 수
@@ -1053,7 +1053,7 @@
   payment_date: "2026-06-11"
   ticker: "CVX"
   name: "쉐브론"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "메리츠증권"
   currency: "USD"
   shares: 17           #기준일 보유 주식 수
@@ -1123,7 +1123,7 @@
   payment_date: "2026-05-29"
   ticker: "316140"
   name: "우리금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "KB증권"
   currency: "KRW"
   shares: 220           #기준일 보유 주식 수
@@ -1137,7 +1137,7 @@
   payment_date: "2026-05-29"
   ticker: "316140"
   name: "우리금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "현대차증권"
   currency: "KRW"
   shares: 31           #기준일 보유 주식 수
@@ -1151,7 +1151,7 @@
   payment_date: "2026-05-29"
   ticker: "316140"
   name: "우리금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "LS증권"
   currency: "KRW"
   shares: 10           #기준일 보유 주식 수
@@ -1165,7 +1165,7 @@
   payment_date: "2026-05-29"
   ticker: "316140"
   name: "우리금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "키움증권"
   currency: "KRW"
   shares: 4           #기준일 보유 주식 수
@@ -1179,7 +1179,7 @@
   payment_date: "2026-05-29"
   ticker: "316140"
   name: "우리금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "키움증권"
   currency: "KRW"
   shares: 0.02           #기준일 보유 주식 수
@@ -1193,7 +1193,7 @@
   payment_date: "2026-05-29"
   ticker: "316140"
   name: "우리금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "우리투자증권"
   currency: "KRW"
   shares: 3           #기준일 보유 주식 수
@@ -1207,7 +1207,7 @@
   payment_date: "2026-05-29"
   ticker: "316140"
   name: "우리금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "신한투자증권"
   currency: "KRW"
   shares: 3           #기준일 보유 주식 수
@@ -1221,7 +1221,7 @@
   payment_date: "2026-05-29"
   ticker: "316140"
   name: "우리금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -1235,7 +1235,7 @@
   payment_date: "2026-05-29"
   ticker: "055550"
   name: "신한지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "SK증권"
   currency: "KRW"
   shares: 3           #기준일 보유 주식 수
@@ -1249,7 +1249,7 @@
   payment_date: "2026-05-29"
   ticker: "055550"
   name: "신한지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -1263,7 +1263,7 @@
   payment_date: "2026-05-29"
   ticker: "138930"
   name: "BNK금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "하나증권"
   currency: "KRW"
   shares: 13           #기준일 보유 주식 수
@@ -1277,7 +1277,7 @@
   payment_date: "2026-05-29"
   ticker: "138930"
   name: "BNK금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -1291,7 +1291,7 @@
   payment_date: "2026-05-29"
   ticker: "138930"
   name: "BNK금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "키움증권"
   currency: "KRW"
   shares: 0.29           #기준일 보유 주식 수
@@ -1305,7 +1305,7 @@
   payment_date: "2026-05-29"
   ticker: "0030R0"
   name: "대신밸류리츠"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "대신증권"
   currency: "KRW"
   shares: 26           #기준일 보유 주식 수
@@ -1319,7 +1319,7 @@
   payment_date: "2026-05-22"
   ticker: "086790"
   name: "하나금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "SK증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -1333,7 +1333,7 @@
   payment_date: "2026-05-22"
   ticker: "086790"
   name: "하나금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -1347,7 +1347,7 @@
   payment_date: "2026-05-21"
   ticker: "105560"
   name: "KB금융"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "SK증권"
   currency: "KRW"
   shares: 3           #기준일 보유 주식 수
@@ -1361,7 +1361,7 @@
   payment_date: "2026-05-21"
   ticker: "105560"
   name: "KB금융"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -1375,7 +1375,7 @@
   payment_date: "2026-05-08"
   ticker: "AXP"
   name: "아메리칸 익스프레스"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "키움증권"
   currency: "USD"
   shares: 32           #기준일 보유 주식 수
@@ -1431,7 +1431,7 @@
   payment_date: "2026-05-06"
   ticker: "0154F0"
   name: "WON 초대형IB&금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 2           #기준일 보유 주식 수
@@ -1445,7 +1445,7 @@
   payment_date: "2026-05-04"
   ticker: "JPM"
   name: "JP모건체이스"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "키움증권"
   currency: "USD"
   shares: 24           #기준일 보유 주식 수
@@ -1459,7 +1459,7 @@
   payment_date: "2026-04-30"
   ticker: "031210"
   name: "서울보증보험"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -1473,7 +1473,7 @@
   payment_date: "2026-04-23"
   ticker: "024110"
   name: "기업은행"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -1487,7 +1487,7 @@
   payment_date: "2026-04-22"
   ticker: "003690"
   name: "코리안리"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 5           #기준일 보유 주식 수
@@ -1515,7 +1515,7 @@
   payment_date: "2026-04-17"
   ticker: "029780"
   name: "삼성카드"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "신한투자증권"
   currency: "KRW"
   shares: 13           #기준일 보유 주식 수
@@ -1529,7 +1529,7 @@
   payment_date: "2026-04-17"
   ticker: "029780"
   name: "삼성카드"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -1557,7 +1557,7 @@
   payment_date: "2026-04-17"
   ticker: "032830"
   name: "삼성생명"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -1585,7 +1585,7 @@
   payment_date: "2026-04-17"
   ticker: "005940"
   name: "NH투자증권"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -1599,7 +1599,7 @@
   payment_date: "2026-04-15"
   ticker: "105560"
   name: "KB금융"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "SK증권"
   currency: "KRW"
   shares: 3           #기준일 보유 주식 수
@@ -1613,7 +1613,7 @@
   payment_date: "2026-04-15"
   ticker: "105560"
   name: "KB금융"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -1627,7 +1627,7 @@
   payment_date: "2026-04-15"
   ticker: "003540"
   name: "대신증권"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -1669,7 +1669,7 @@
   payment_date: "2026-04-10"
   ticker: "086790"
   name: "하나금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -1683,7 +1683,7 @@
   payment_date: "2026-04-10"
   ticker: "086790"
   name: "iM금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "키움증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -1697,7 +1697,7 @@
   payment_date: "2026-04-09"
   ticker: "138930"
   name: "BNK금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "하나증권"
   currency: "KRW"
   shares: 6           #기준일 보유 주식 수
@@ -1711,7 +1711,7 @@
   payment_date: "2026-04-09"
   ticker: "138930"
   name: "BNK금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -1725,7 +1725,7 @@
   payment_date: "2026-04-08"
   ticker: "316140"
   name: "우리금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "KB증권"
   currency: "KRW"
   shares: 189          #기준일 보유 주식 수
@@ -1739,7 +1739,7 @@
   payment_date: "2026-04-08"
   ticker: "316140"
   name: "우리금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "LS증권"
   currency: "KRW"
   shares: 8          #기준일 보유 주식 수
@@ -1753,7 +1753,7 @@
   payment_date: "2026-04-08"
   ticker: "316140"
   name: "우리금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "키움증권"
   currency: "KRW"
   shares: 4          #기준일 보유 주식 수
@@ -1767,7 +1767,7 @@
   payment_date: "2026-04-08"
   ticker: "316140"
   name: "우리금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "키움증권"
   currency: "KRW"
   shares: 0.021          #기준일 보유 주식 수
@@ -1781,7 +1781,7 @@
   payment_date: "2026-04-08"
   ticker: "316140"
   name: "우리금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "신한투자증권"
   currency: "KRW"
   shares: 3           #기준일 보유 주식 수
@@ -1795,7 +1795,7 @@
   payment_date: "2026-04-08"
   ticker: "316140"
   name: "우리금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "우리투자증권"
   currency: "KRW"
   shares: 3           #기준일 보유 주식 수
@@ -1809,7 +1809,7 @@
   payment_date: "2026-04-08"
   ticker: "316140"
   name: "우리금융지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -1823,7 +1823,7 @@
   payment_date: "2026-04-07"
   ticker: "WMT"
   name: "월마트"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "키움증권"
   currency: "USD"
   shares: 17           #기준일 보유 주식 수
@@ -1837,7 +1837,7 @@
   payment_date: "2026-04-03"
   ticker: "055550"
   name: "신한지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "SK증권"
   currency: "KRW"
   shares: 3           #기준일 보유 주식 수
@@ -1851,7 +1851,7 @@
   payment_date: "2026-04-03"
   ticker: "055550"
   name: "신한지주"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "교보증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -1893,7 +1893,7 @@
   payment_date: "2026-03-31"
   ticker: "SCHD"
   name: "Schwab 미국 배당주 ETF"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "신한투자증권"
   currency: "USD"
   shares: 0.03           #기준일 보유 주식 수
@@ -1907,7 +1907,7 @@
   payment_date: "2026-03-26"
   ticker: "VNQ"
   name: "Vanguard 부동산 ETF"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "신한투자증권"
   currency: "USD"
   shares: 0.01           #기준일 보유 주식 수
@@ -1921,7 +1921,7 @@
   payment_date: "2026-03-26"
   ticker: "SPYD"
   name: "SPDR Portfolio S&P 500 고배당 ETF"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "신한투자증권"
   currency: "USD"
   shares: 0.04           #기준일 보유 주식 수
@@ -1935,7 +1935,7 @@
   payment_date: "2026-03-26"
   ticker: "SPYG"
   name: "SPDR Portfolio S&P 500 성장 ETF"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "키움증권"
   currency: "USD"
   shares: 56           #기준일 보유 주식 수
@@ -1949,7 +1949,7 @@
   payment_date: "2026-03-18"
   ticker: "SPYM"
   name: "SPDR Portfolio S&P 500 ETF"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "키움증권"
   currency: "USD"
   shares: 176           #기준일 보유 주식 수
@@ -1963,7 +1963,7 @@
   payment_date: "2026-03-17"
   ticker: "SPYM"
   name: "SPDR Portfolio S&P 500 ETF"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "대신증권"
   currency: "USD"
   shares: 5           #기준일 보유 주식 수
@@ -2033,7 +2033,7 @@
   payment_date: "2026-02-26"
   ticker: "0030R0"
   name: "대신밸류리츠"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "대신증권"
   currency: "KRW"
   shares: 26           #기준일 보유 주식 수
@@ -2061,7 +2061,7 @@
   payment_date: "2026-02-19"
   ticker: "MS"
   name: "모건 스탠리"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "메리츠증권"
   currency: "USD"
   shares: 31           #기준일 보유 주식 수
@@ -2075,7 +2075,7 @@
   payment_date: "2026-02-10"
   ticker: "AXP"
   name: "아메리칸 익스프레스"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "키움증권"
   currency: "USD"
   shares: 27           #기준일 보유 주식 수
@@ -2117,7 +2117,7 @@
   payment_date: "2026-02-03"
   ticker: "499660"
   name: "TIGER CD금리플러스액티브(합성)"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "KB증권"
   currency: "KRW"
   shares: 3           #기준일 보유 주식 수
@@ -2131,7 +2131,7 @@
   payment_date: "2026-02-03"
   ticker: "499660"
   name: "TIGER CD금리플러스액티브(합성)"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "KB증권"
   currency: "KRW"
   shares: 1           #기준일 보유 주식 수
@@ -2145,7 +2145,7 @@
   payment_date: "2026-02-03"
   ticker: "JPM"
   name: "JP모건체이스"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "키움증권"
   currency: "USD"
   shares: 22           #기준일 보유 주식 수
@@ -2159,7 +2159,7 @@
   payment_date: "2026-01-06"
   ticker: "WMT"
   name: "월마트"
-  account_type: "일반 위탁"
+  account_type: "일반"
   securities: "NH투자증권"
   currency: "USD"
   shares: 34           #기준일 보유 주식 수

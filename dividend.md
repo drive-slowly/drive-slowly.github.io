@@ -16,12 +16,12 @@ permalink: /dividend/
 {% for item in site.data.dividends %}
   {% if item.currency == "USD" %}
     {% assign total_usd = total_usd | plus: item.net_received %}
-    {% if item.account_type == "일반 위탁" or item.account_type == "General Brokerage" %}
+    {% if item.account_type == "일반" or item.account_type == "General Brokerage" %}
       {% assign gen_usd = gen_usd | plus: item.net_received %}
     {% endif %}
   {% else %}
     {% assign total_krw = total_krw | plus: item.net_received %}
-    {% if item.account_type == "일반 위탁" or item.account_type == "General Brokerage" %}
+    {% if item.account_type == "일반" or item.account_type == "General Brokerage" %}
       {% assign gen_krw = gen_krw | plus: item.net_received %}
     {% elsif item.account_type == "ISA" %}
       {% assign isa_krw = isa_krw | plus: item.net_received %}
@@ -53,7 +53,7 @@ permalink: /dividend/
   </thead>
   <tbody>
     <tr style="background: none !important;">
-      <td style="text-align: left; {{ td }}">일반 위탁</td>
+      <td style="text-align: left; {{ td }}">일반</td>
       <td style="text-align: right; {{ td }}">{% if gen_usd > 0 %}${{ gen_c | divided_by: 100 }}.{{ gen_c | modulo: 100 | plus: 100 | slice: 1, 2 }}{% else %}-{% endif %}</td>
       <td style="text-align: right; {{ td }}">{% if gen_krw >= 1000000 %}{{ gen_krw | divided_by: 1000000 | floor }},{{ gen_krw | modulo: 1000000 | divided_by: 1000 | floor | plus: 1000 | slice: 1, 3 }},{{ gen_krw | modulo: 1000 | plus: 1000 | slice: 1, 3 }}원{% elsif gen_krw >= 1000 %}{{ gen_krw | divided_by: 1000 | floor }},{{ gen_krw | modulo: 1000 | plus: 1000 | slice: 1, 3 }}원{% elsif gen_krw > 0 %}{{ gen_krw }}원{% else %}0원{% endif %}</td>
     </tr>
@@ -134,7 +134,7 @@ permalink: /dividend/
       {% assign r_c = item.net_received | times: 100 | round %}
       <tr style="background: none !important;">
         <td style="text-align: left; {{ td }}">{{ item.payment_date }}</td>
-        <td style="text-align: left; {{ td }}">{% if item.account_type == "General Brokerage" %}일반 위탁{% else %}{{ item.account_type }}{% endif %}</td>
+        <td style="text-align: left; {{ td }}">{% if item.account_type == "General Brokerage" %}일반{% else %}{{ item.account_type }}{% endif %}</td>
         <td style="text-align: left; {{ td }}">{{ item.name }}</td>
         <td style="text-align: left; {{ td }}">{{ item.securities }}</td>
         <td style="text-align: right; {{ td }}">
