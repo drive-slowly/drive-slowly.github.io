@@ -22,13 +22,16 @@
 {% assign krw_ranked = "" | split: "" %}
 {% for name in krw_names %}
   {% assign sum = 0 %}
-  {% assign cnt = 0 %}
+  {% assign pay_dates = "" | split: "" %}
   {% for item in site.data.dividends %}
     {% if item.currency != "USD" and item.name == name %}
       {% assign sum = sum | plus: item.net_received %}
-      {% assign cnt = cnt | plus: 1 %}
+      {% unless pay_dates contains item.payment_date %}
+        {% assign pay_dates = pay_dates | push: item.payment_date %}
+      {% endunless %}
     {% endif %}
   {% endfor %}
+  {% assign cnt = pay_dates | size %}
   {% assign padded = sum | plus: 1000000000 | append: "|" | append: name | append: "|" | append: sum | append: "|" | append: cnt %}
   {% assign krw_ranked = krw_ranked | push: padded %}
 {% endfor %}
@@ -37,13 +40,16 @@
 {% assign usd_ranked = "" | split: "" %}
 {% for name in usd_names %}
   {% assign sum = 0 %}
-  {% assign cnt = 0 %}
+  {% assign pay_dates = "" | split: "" %}
   {% for item in site.data.dividends %}
     {% if item.currency == "USD" and item.name == name %}
       {% assign sum = sum | plus: item.net_received %}
-      {% assign cnt = cnt | plus: 1 %}
+      {% unless pay_dates contains item.payment_date %}
+        {% assign pay_dates = pay_dates | push: item.payment_date %}
+      {% endunless %}
     {% endif %}
   {% endfor %}
+  {% assign cnt = pay_dates | size %}
   {% assign cents = sum | times: 100 | round %}
   {% assign padded = cents | plus: 1000000000 | append: "|" | append: name | append: "|" | append: cents | append: "|" | append: cnt %}
   {% assign usd_ranked = usd_ranked | push: padded %}
