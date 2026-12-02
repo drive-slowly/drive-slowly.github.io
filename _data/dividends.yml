@@ -391,6 +391,244 @@
   tax_local: 0        # 주민세
   net_received: 320     # 세후 배당금
 
+- record_date: "2026-06-30"
+  payment_date: "2026-07-01"
+  ticker: "497880"
+  name: "SOL CD금리&머니마켓액티브"
+  account_type: "ISA"
+  securities: "KB증권"
+  currency: "KRW"
+  shares: 709           #기준일 보유 주식 수
+  distribution_per_share: 130 #주당 배당금
+  dividends: 92170       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 92170     # 세후 배당금
+
+- record_date: "2026-06-24"
+  payment_date: "2026-06-30"
+  ticker: "SCHD"
+  name: "Schwab 미국 배당주 ETF"
+  account_type: "일반 위탁"
+  securities: "신한투자증권"
+  currency: "USD"
+  shares: 0.03           #기준일 보유 주식 수
+  distribution_per_share: 0.2525 #주당 배당금
+  dividends: 0.01       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 0.01     # 세후 배당금
+
+- record_date: "2026-06-24"
+  payment_date: "2026-06-29"
+  ticker: "VNQ"
+  name: "Vanguard 부동산 ETF"
+  account_type: "일반 위탁"
+  securities: "신한투자증권"
+  currency: "USD"
+  shares: 0.01           #기준일 보유 주식 수
+  distribution_per_share: 0.8554 #주당 배당금
+  dividends: 0.01       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 0.01     # 세후 배당금
+
+- record_date: "2026-03-31"
+  payment_date: "2026-06-26"
+  ticker: "001720"
+  name: "신영증권"
+  account_type: "일반위탁"
+  securities: "우리투자증권"
+  currency: "KRW"
+  shares: 1           #기준일 보유 주식 수
+  distribution_per_share: 7500 #주당 배당금
+  dividends: 7500       # 세전 배당금
+  tax_income: 1050       # 배당소득세
+  tax_local: 100        # 주민세
+  net_received: 6350     # 세후 배당금
+
+- record_date: "2026-03-31"
+  payment_date: "2026-06-26"
+  ticker: "001720"
+  name: "신영증권"
+  account_type: "일반위탁"
+  securities: "한화투자증권"
+  currency: "KRW"
+  shares: 1           #기준일 보유 주식 수
+  distribution_per_share: 7500 #주당 배당금
+  dividends: 7500       # 세전 배당금
+  tax_income: 1050       # 배당소득세
+  tax_local: 100        # 주민세
+  net_received: 6350     # 세후 배당금
+
+- record_date: "2026-03-31"
+  payment_date: "2026-06-26"
+  ticker: "001720"
+  name: "신영증권"
+  account_type: "일반위탁"
+  securities: "신한투자증권"
+  currency: "KRW"
+  shares: 1           #기준일 보유 주식 수
+  distribution_per_share: 7500 #주당 배당금
+  dividends: 7500       # 세전 배당금
+  tax_income: 1050       # 배당소득세
+  tax_local: 100        # 주민세
+  net_received: 6350     # 세후 배당금
+
+- record_date: "2026-03-31"
+  payment_date: "2026-06-26"
+  ticker: "001720"
+  name: "신영증권"
+  account_type: "일반위탁"
+  securities: "대신증권"
+  currency: "KRW"
+  shares: 1           #기준일 보유 주식 수
+  distribution_per_share: 7500 #주당 배당금
+  dividends: 7500       # 세전 배당금
+  tax_income: 1050       # 배당소득세
+  tax_local: 100        # 주민세
+  net_received: 6350     # 세후 배당금
+
+- record_date: "2026-03-31"
+  payment_date: "2026-06-26"
+  ticker: "001720"
+  name: "신영증권"
+  account_type: "일반위탁"
+  securities: "토스증권"
+  currency: "KRW"
+  shares: 1           #기준일 보유 주식 수
+  distribution_per_share: 7500 #주당 배당금
+  dividends: 7500       # 세전 배당금
+  tax_income: 1050       # 배당소득세
+  tax_local: 100        # 주민세
+  net_received: 6350     # 세후 배당금
+
+- record_date: "2026-06-22"
+  payment_date: "2026-06-25"
+  ticker: "SPYD"
+  name: "SPDR Portfolio S&P 500 고배당 ETF"
+  account_type: "일반 위탁"
+  securities: "신한투자증권"
+  currency: "USD"
+  shares: 0.04           #기준일 보유 주식 수
+  distribution_per_share: 0.542849 #주당 배당금
+  dividends: 0.02       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 0.02     # 세후 배당금
+
+- record_date: "2026-06-22"
+  payment_date: "2026-06-24"
+  ticker: "SPYG"
+  name: "SPDR Portfolio S&P 500 성장 ETF"
+  account_type: "일반 위탁"
+  securities: "메리츠증권"
+  currency: "USD"
+  shares: 43           #기준일 보유 주식 수
+  distribution_per_share: 0.14847 #주당 배당금
+  dividends: 6.38       # 세전 배당금
+  tax_income: 0.96       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 5.42     # 세후 배당금
+
+- record_date: "2026-06-12"
+  payment_date: "2026-06-17"
+  ticker: "SPYM"
+  name: "SPDR Portfolio S&P 500 ETF"
+  account_type: "일반 위탁"
+  securities: "메리츠증권"
+  currency: "USD"
+  shares: 181           #기준일 보유 주식 수
+  distribution_per_share: 0.23923 #주당 배당금
+  dividends: 43.30       # 세전 배당금
+  tax_income: 6.50       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 36.80     # 세후 배당금
+
+- record_date: "2026-06-11"
+  payment_date: "2026-06-16"
+  ticker: "0026S0"
+  name: "1Q 미국S&P500"
+  account_type: "연금저축"
+  securities: "미래에셋증권"
+  currency: "KRW"
+  shares: 11           #기준일 보유 주식 수
+  distribution_per_share: 35 #주당 배당금
+  dividends: 385       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 385     # 세후 배당금 
+
+- record_date: "2026-05-19"
+  payment_date: "2026-06-11"
+  ticker: "CVX"
+  name: "쉐브론"
+  account_type: "일반 위탁"
+  securities: "메리츠증권"
+  currency: "USD"
+  shares: 17           #기준일 보유 주식 수
+  distribution_per_share: 1.78 #주당 배당금
+  dividends: 30.26       # 세전 배당금
+  tax_income: 4.54       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 25.72     # 세후 배당금
+
+- record_date: "2026-05-15"
+  payment_date: "2026-06-05"
+  ticker: "402340"
+  name: "SK스퀘어"
+  account_type: "일반위탁"
+  securities: "KB증권"
+  currency: "KRW"
+  shares: 14           #기준일 보유 주식 수
+  distribution_per_share: 1550 #주당 배당금
+  dividends: 21700       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 21700     # 세후 배당금
+
+- record_date: "2026-05-15"
+  payment_date: "2026-06-05"
+  ticker: "402340"
+  name: "SK스퀘어"
+  account_type: "일반위탁"
+  securities: "메리츠증권"
+  currency: "KRW"
+  shares: 8           #기준일 보유 주식 수
+  distribution_per_share: 1550 #주당 배당금
+  dividends: 12400       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 12400     # 세후 배당금
+
+- record_date: "2026-05-15"
+  payment_date: "2026-06-05"
+  ticker: "402340"
+  name: "SK스퀘어"
+  account_type: "일반위탁"
+  securities: "KB증권"
+  currency: "KRW"
+  shares: 2           #기준일 보유 주식 수
+  distribution_per_share: 1550 #주당 배당금
+  dividends: 3100       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 3100     # 세후 배당금
+
+- record_date: "2026-05-29"
+  payment_date: "2026-06-01"
+  ticker: "497880"
+  name: "SOL CD금리&머니마켓액티브"
+  account_type: "ISA"
+  securities: "KB증권"
+  currency: "KRW"
+  shares: 921           #기준일 보유 주식 수
+  distribution_per_share: 125 #주당 배당금
+  dividends: 115125       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 115125     # 세후 배당금
+
 - record_date: "2026-05-11"
   payment_date: "2026-05-29"
   ticker: "316140"
