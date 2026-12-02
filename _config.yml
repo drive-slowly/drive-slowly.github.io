@@ -3,4 +3,5 @@ description: 투자 및 배당 기록장
 theme: minima
 header_pages:
   - dividend.md
+  - dividend_list.md
   - about.md
