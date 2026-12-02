@@ -391,6 +391,342 @@
   tax_local: 0        # 주민세
   net_received: 320     # 세후 배당금
 
+- record_date: "2026-05-11"
+  payment_date: "2026-05-29"
+  ticker: "316140"
+  name: "우리금융지주"
+  account_type: "일반 위탁"
+  securities: "KB증권"
+  currency: "KRW"
+  shares: 220           #기준일 보유 주식 수
+  distribution_per_share: 220 #주당 배당금
+  dividends: 48400       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 48400     # 세후 배당금
+
+- record_date: "2026-05-11"
+  payment_date: "2026-05-29"
+  ticker: "316140"
+  name: "우리금융지주"
+  account_type: "일반 위탁"
+  securities: "현대차증권"
+  currency: "KRW"
+  shares: 31           #기준일 보유 주식 수
+  distribution_per_share: 220 #주당 배당금
+  dividends: 6820       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 6820     # 세후 배당금
+
+- record_date: "2026-05-11"
+  payment_date: "2026-05-29"
+  ticker: "316140"
+  name: "우리금융지주"
+  account_type: "일반 위탁"
+  securities: "LS증권"
+  currency: "KRW"
+  shares: 10           #기준일 보유 주식 수
+  distribution_per_share: 220 #주당 배당금
+  dividends: 2220       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 2220     # 세후 배당금
+
+- record_date: "2026-05-11"
+  payment_date: "2026-05-29"
+  ticker: "316140"
+  name: "우리금융지주"
+  account_type: "일반 위탁"
+  securities: "키움증권"
+  currency: "KRW"
+  shares: 4           #기준일 보유 주식 수
+  distribution_per_share: 220 #주당 배당금
+  dividends: 880       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 880     # 세후 배당금
+
+- record_date: "2026-05-11"
+  payment_date: "2026-05-29"
+  ticker: "316140"
+  name: "우리금융지주"
+  account_type: "일반 위탁"
+  securities: "키움증권"
+  currency: "KRW"
+  shares: 0.02           #기준일 보유 주식 수
+  distribution_per_share: 220 #주당 배당금
+  dividends: 5       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 5     # 세후 배당금
+
+- record_date: "2026-05-11"
+  payment_date: "2026-05-29"
+  ticker: "316140"
+  name: "우리금융지주"
+  account_type: "일반 위탁"
+  securities: "우리투자증권"
+  currency: "KRW"
+  shares: 3           #기준일 보유 주식 수
+  distribution_per_share: 220 #주당 배당금
+  dividends: 660       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 660     # 세후 배당금
+
+- record_date: "2026-05-11"
+  payment_date: "2026-05-29"
+  ticker: "316140"
+  name: "우리금융지주"
+  account_type: "일반 위탁"
+  securities: "신한투자증권"
+  currency: "KRW"
+  shares: 3           #기준일 보유 주식 수
+  distribution_per_share: 220 #주당 배당금
+  dividends: 660       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 660     # 세후 배당금
+
+- record_date: "2026-05-11"
+  payment_date: "2026-05-29"
+  ticker: "316140"
+  name: "우리금융지주"
+  account_type: "일반 위탁"
+  securities: "교보증권"
+  currency: "KRW"
+  shares: 1           #기준일 보유 주식 수
+  distribution_per_share: 220 #주당 배당금
+  dividends: 220       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 220     # 세후 배당금
+
+- record_date: "2026-04-30"
+  payment_date: "2026-05-29"
+  ticker: "055550"
+  name: "신한지주"
+  account_type: "일반 위탁"
+  securities: "SK증권"
+  currency: "KRW"
+  shares: 3           #기준일 보유 주식 수
+  distribution_per_share: 740 #주당 배당금
+  dividends: 2220       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 2220     # 세후 배당금
+
+- record_date: "2026-04-30"
+  payment_date: "2026-05-29"
+  ticker: "055550"
+  name: "신한지주"
+  account_type: "일반 위탁"
+  securities: "교보증권"
+  currency: "KRW"
+  shares: 1           #기준일 보유 주식 수
+  distribution_per_share: 740 #주당 배당금
+  dividends: 740       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 740     # 세후 배당금
+
+- record_date: "2026-05-15"
+  payment_date: "2026-05-29"
+  ticker: "138930"
+  name: BNK금융지주"
+  account_type: "일반 위탁"
+  securities: "하나증권"
+  currency: "KRW"
+  shares: 13           #기준일 보유 주식 수
+  distribution_per_share: 150 #주당 배당금
+  dividends: 1950       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 1950     # 세후 배당금
+
+- record_date: "2026-05-15"
+  payment_date: "2026-05-29"
+  ticker: "138930"
+  name: BNK금융지주"
+  account_type: "일반 위탁"
+  securities: "교보증권"
+  currency: "KRW"
+  shares: 1           #기준일 보유 주식 수
+  distribution_per_share: 150 #주당 배당금
+  dividends: 150       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 150     # 세후 배당금
+
+- record_date: "2026-05-15"
+  payment_date: "2026-05-29"
+  ticker: "138930"
+  name: BNK금융지주"
+  account_type: "일반 위탁"
+  securities: "키움증권"
+  currency: "KRW"
+  shares: 0.29           #기준일 보유 주식 수
+  distribution_per_share: 150 #주당 배당금
+  dividends: 44       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 44     # 세후 배당금
+
+- record_date: "2026-02-28"
+  payment_date: "2026-05-29"
+  ticker: "0030R0"
+  name: "대신밸류리츠"
+  account_type: "일반 위탁"
+  securities: "대신증권"
+  currency: "KRW"
+  shares: 26           #기준일 보유 주식 수
+  distribution_per_share: 73 #주당 배당금
+  dividends: 1901       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 1901     # 세후 배당금 
+
+- record_date: "2026-05-11"
+  payment_date: "2026-05-22"
+  ticker: "086790"
+  name: "하나금융지주"
+  account_type: "일반 위탁"
+  securities: "SK증권"
+  currency: "KRW"
+  shares: 1           #기준일 보유 주식 수
+  distribution_per_share: 1145 #주당 배당금
+  dividends: 1145       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 1145     # 세후 배당금 
+
+- record_date: "2026-05-11"
+  payment_date: "2026-05-22"
+  ticker: "086790"
+  name: "하나금융지주"
+  account_type: "일반 위탁"
+  securities: "교보증권"
+  currency: "KRW"
+  shares: 1           #기준일 보유 주식 수
+  distribution_per_share: 1145 #주당 배당금
+  dividends: 1145       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 1145     # 세후 배당금 
+
+- record_date: "2026-05-08"
+  payment_date: "2026-05-21"
+  ticker: "105560"
+  name: "KB금융"
+  account_type: "일반 위탁"
+  securities: "SK증권"
+  currency: "KRW"
+  shares: 3           #기준일 보유 주식 수
+  distribution_per_share: 1143 #주당 배당금
+  dividends: 3429       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 3429     # 세후 배당금 
+
+- record_date: "2026-05-08"
+  payment_date: "2026-05-21"
+  ticker: "105560"
+  name: "KB금융"
+  account_type: "일반 위탁"
+  securities: "교보증권"
+  currency: "KRW"
+  shares: 1           #기준일 보유 주식 수
+  distribution_per_share: 1143 #주당 배당금
+  dividends: 1143       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 1143     # 세후 배당금 
+
+- record_date: "2026-05-04"
+  payment_date: "2026-05-08"
+  ticker: "AXP"
+  name: "아메리칸 익스프레스"
+  account_type: "일반 위탁"
+  securities: "키움증권"
+  currency: "USD"
+  shares: 32           #기준일 보유 주식 수
+  distribution_per_share: 0.95 #주당 배당금
+  dividends: 30.40       # 세전 배당금
+  tax_income: 4.56       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 25.84     # 세후 배당금
+
+- record_date: "2026-04-30"
+  payment_date: "2026-05-06"
+  ticker: "379800"
+  name: "KODEX 미국S&P500"
+  account_type: "ISA"
+  securities: "신한투자증권"
+  currency: "KRW"
+  shares: 497           #기준일 보유 주식 수
+  distribution_per_share: 118 #주당 배당금
+  dividends: 58646       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 58646     # 세후 배당금
+
+- record_date: "2026-04-30"
+  payment_date: "2026-05-06"
+  ticker: "0013P0"
+  name: "RISE 미국은행TOP10"
+  account_type: "ISA"
+  securities: "신한투자증권"
+  currency: "KRW"
+  shares: 312           #기준일 보유 주식 수
+  distribution_per_share: 19 #주당 배당금
+  dividends: 5928       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 5928     # 세후 배당금
+
+- record_date: "2026-04-30"
+  payment_date: "2026-05-06"
+  ticker: "0154F0"
+  name: "WON 초대형IB&금융지주"
+  account_type: "ISA"
+  securities: "신한투자증권"
+  currency: "KRW"
+  shares: 276           #기준일 보유 주식 수
+  distribution_per_share: 259 #주당 배당금
+  dividends: 71484       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 71484     # 세후 배당금
+
+- record_date: "2026-04-30"
+  payment_date: "2026-05-06"
+  ticker: "0154F0"
+  name: "WON 초대형IB&금융지주"
+  account_type: "일반 위탁"
+  securities: "교보증권"
+  currency: "KRW"
+  shares: 2           #기준일 보유 주식 수
+  distribution_per_share: 259 #주당 배당금
+  dividends: 518       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 518     # 세후 배당금
+
+- record_date: "2026-04-06"
+  payment_date: "2026-05-04"
+  ticker: "JPM"
+  name: "JP모건체이스"
+  account_type: "일반 위탁"
+  securities: "키움증권"
+  currency: "USD"
+  shares: 24           #기준일 보유 주식 수
+  distribution_per_share: 1.5 #주당 배당금
+  dividends: 36       # 세전 배당금
+  tax_income: 5.4       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 30.60     # 세후 배당금
+
 - record_date: "2026-04-03"
   payment_date: "2026-04-30"
   ticker: "031210"
@@ -558,20 +894,6 @@
   tax_income: 0       # 배당소득세
   tax_local: 0        # 주민세
   net_received: 1605     # 세후 배당금 
-
-- record_date: "2026-03-27"
-  payment_date: "2026-04-15"
-  ticker: "003540"
-  name: "대신증권"
-  account_type: "일반 위탁"
-  securities: "교보증권"
-  currency: "KRW"
-  shares: 1           #기준일 보유 주식 수
-  distribution_per_share: 1200 #주당 배당금
-  dividends: 1200       # 세전 배당금
-  tax_income: 0       # 배당소득세
-  tax_local: 0        # 주민세
-  net_received: 1200     # 세후 배당금 
 
 - record_date: "2026-03-27"
   payment_date: "2026-04-15"
