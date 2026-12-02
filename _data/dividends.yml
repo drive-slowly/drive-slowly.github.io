@@ -391,6 +391,62 @@
   tax_local: 0        # 주민세
   net_received: 320     # 세후 배당금
 
+- record_date: "2026-10-15"
+  payment_date: "2026-10-19"
+  ticker: "0094M0"
+  name: "RISE 코리아밸류업위클리고정커버드콜"
+  account_type: "일반 위탁"
+  securities: "KB증권"
+  currency: "KRW"
+  shares: 291           #기준일 보유 주식 수
+  distribution_per_share: 465 #주당 배당금
+  dividends: 135315       # 세전 배당금
+  tax_income: 1340       # 배당소득세
+  tax_local: 130        # 주민세
+  net_received: 133845     # 세후 배당금
+
+- record_date: "2026-10-15"
+  payment_date: "2026-10-16"
+  ticker: "0105E0"
+  name: "SOL 코리아고배당"
+  account_type: "ISA"
+  securities: "KB증권"
+  currency: "KRW"
+  shares: 28           #기준일 보유 주식 수
+  distribution_per_share: 60 #주당 배당금
+  dividends: 1680       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 1680     # 세후 배당금
+
+- record_date: "2026-09-30"
+  payment_date: "2026-10-02"
+  ticker: "472150"
+  name: "TIGER 배당커버드콜액티브"
+  account_type: "일반 위탁"
+  securities: "우리투자증권"
+  currency: "KRW"
+  shares: 180           #기준일 보유 주식 수
+  distribution_per_share: 425 #주당 배당금
+  dividends: 76500       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 76500     # 세후 배당금
+
+- record_date: "2026-09-30"
+  payment_date: "2026-10-01"
+  ticker: "497880"
+  name: "SOL CD금리&머니마켓액티브"
+  account_type: "ISA"
+  securities: "KB증권"
+  currency: "KRW"
+  shares: 202           #기준일 보유 주식 수
+  distribution_per_share: 140 #주당 배당금
+  dividends: 28280       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 28280     # 세후 배당금
+
 - record_date: "2026-09-23"
   payment_date: "2026-09-29"
   ticker: "SCHD"
