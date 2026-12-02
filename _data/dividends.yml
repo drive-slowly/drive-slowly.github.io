@@ -391,6 +391,146 @@
   tax_local: 0        # 주민세
   net_received: 320     # 세후 배당금
 
+- record_date: "2026-03-25"
+  payment_date: "2026-03-31"
+  ticker: "SCHD"
+  name: "Schwab US Dividend Equity ETF"
+  account_type: "일반 위탁"
+  securities: "신한투자증권"
+  currency: "USD"
+  shares: 0.03           #기준일 보유 주식 수
+  distribution_per_share: 0.2569 #주당 배당금
+  dividends: 0.01       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 0.01     # 세후 배당금
+
+- record_date: "2026-03-24"
+  payment_date: "2026-03-26"
+  ticker: "VNQ"
+  name: "Vanguard Real Estate ETF"
+  account_type: "일반 위탁"
+  securities: "신한투자증권"
+  currency: "USD"
+  shares: 0.01           #기준일 보유 주식 수
+  distribution_per_share: 0.9457 #주당 배당금
+  dividends: 0.01       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 0.01     # 세후 배당금
+
+- record_date: "2026-03-23"
+  payment_date: "2026-03-26"
+  ticker: "SPYD"
+  name: "SPDR Portfolio S&P 500 High Dividend ETF"
+  account_type: "일반 위탁"
+  securities: "신한투자증권"
+  currency: "USD"
+  shares: 0.04           #기준일 보유 주식 수
+  distribution_per_share: 0.4190 #주당 배당금
+  dividends: 0.01       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 0.01     # 세후 배당금
+
+- record_date: "2026-03-23"
+  payment_date: "2026-03-26"
+  ticker: "SPYG"
+  name: "SPDR Portfolio S&P 500 Growth ETF"
+  account_type: "일반 위탁"
+  securities: "키움증권"
+  currency: "USD"
+  shares: 56           #기준일 보유 주식 수
+  distribution_per_share: 0.12923 #주당 배당금
+  dividends: 7.24       # 세전 배당금
+  tax_income: 1.09       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 6.15     # 세후 배당금
+
+- record_date: "2026-03-13"
+  payment_date: "2026-03-18"
+  ticker: "SPYM"
+  name: "SPDR Portfolio S&P 500 ETF"
+  account_type: "일반 위탁"
+  securities: "키움증권"
+  currency: "USD"
+  shares: 176           #기준일 보유 주식 수
+  distribution_per_share: 0.194116 #주당 배당금
+  dividends: 34.17       # 세전 배당금
+  tax_income: 5.13       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 29.04     # 세후 배당금
+
+- record_date: "2026-03-13"
+  payment_date: "2026-03-17"
+  ticker: "SPYM"
+  name: "State Street SPDR Portfolio S&P 500 ETF"
+  account_type: "일반 위탁"
+  securities: "대신증권"
+  currency: "USD"
+  shares: 5           #기준일 보유 주식 수
+  distribution_per_share: 0.1940 #주당 배당금
+  dividends: 0.97       # 세전 배당금
+  tax_income: 0.15       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 0.82     # 세후 배당금
+
+- record_date: "2026-03-13"
+  payment_date: "2026-03-17"
+  ticker: "498860"
+  name: "RISE 코리아금융고배당"
+  account_type: "ISA"
+  securities: "신한투자증권"
+  currency: "KRW"
+  shares: 184           #기준일 보유 주식 수
+  distribution_per_share: 50 #주당 배당금
+  dividends: 9200       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 9200     # 세후 배당금 
+
+- record_date: "2026-03-13"
+  payment_date: "2026-03-16"
+  ticker: "0026S0"
+  name: "1Q 미국S&P500"
+  account_type: "ISA"
+  securities: "신한투자증권"
+  currency: "KRW"
+  shares: 897           #기준일 보유 주식 수
+  distribution_per_share: 29 #주당 배당금
+  dividends: 26013       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 26013     # 세후 배당금 
+
+- record_date: "2026-03-13"
+  payment_date: "2026-03-16"
+  ticker: "0026S0"
+  name: "1Q 미국S&P500"
+  account_type: "연금저축"
+  securities: "미래에셋증권"
+  currency: "KRW"
+  shares: 10           #기준일 보유 주식 수
+  distribution_per_share: 29 #주당 배당금
+  dividends: 290       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 290     # 세후 배당금 
+
+- record_date: "2026-02-27"
+  payment_date: "2026-03-04"
+  ticker: "0013P0"
+  name: "RISE 미국은행TOP10"
+  account_type: "ISA"
+  securities: "신한투자증권"
+  currency: "KRW"
+  shares: 294           #기준일 보유 주식 수
+  distribution_per_share: 21 #주당 배당금
+  dividends: 6174       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 6174     # 세후 배당금  
+
 - record_date: "2025-11-30"
   payment_date: "2026-02-26"
   ticker: "0030R0"
