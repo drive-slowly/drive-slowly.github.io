@@ -128,12 +128,13 @@ permalink: /calculator/
   .rp-result-row:last-child {
     margin-bottom: 0;
   }
-  .rp-result-row.highlight {
+  .rp-result-row.rp-highlight {
     padding-top: 12px;
     border-top: 1px dashed var(--border-input);
     font-size: 16px;
     font-weight: 700;
     color: var(--text-title);
+    background-color: transparent !important; /* 배경색 투명 강제 */
   }
   .rp-val-primary {
     color: var(--accent-highlight);
@@ -200,7 +201,7 @@ permalink: /calculator/
       <span>잔여 예수금 최대 정수 이자</span>
       <strong id="remInterest">-</strong>
     </div>
-    <div class="rp-result-row highlight">
+    <div class="rp-result-row rp-highlight">
       <span>최종 RP 매수금액</span>
       <span class="rp-val-primary" id="finalPurchase">-</span>
     </div>
