@@ -1515,7 +1515,7 @@
   payment_date: "2026-04-17"
   ticker: "029780"
   name: "삼성카드"
-  account_type: "일반"
+  account_type: "ISA"
   securities: "신한투자증권"
   currency: "KRW"
   shares: 13           #기준일 보유 주식 수
