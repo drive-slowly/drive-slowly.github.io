@@ -109,8 +109,8 @@ permalink: /calculator/
   .rp-result-box {
     margin-top: 24px;
     padding: 20px;
-    background-color: var(--bg-result);
-    border: 1px solid var(--border-color);
+    background-color: #162032 !important; /* 배경색 어둡게 강제 고정 */
+    border: 1px solid #334155 !important;
     border-radius: 12px;
     display: none;
   }
@@ -146,11 +146,11 @@ permalink: /calculator/
   .rp-detail-box {
     margin-top: 14px;
     padding: 12px;
-    background-color: var(--bg-detail);
-    border: 1px solid var(--border-color);
+    background-color: #0f172a !important; /* 상세 요약 박스도 어둡게 강제 고정 */
+    border: 1px solid #334155 !important;
     border-radius: 8px;
     font-size: 13px;
-    color: var(--text-main);
+    color: #e2e8f0 !important;
     line-height: 1.6;
   }
   .rp-detail-box strong {
