@@ -5,23 +5,67 @@ permalink: /calculator/
 ---
 
 <style>
+  /* 기본 라이트모드 색상 변수 */
   .rp-calc-container {
-    background: #ffffff;
+    --bg-card: #ffffff;
+    --bg-input: #ffffff;
+    --bg-result: #f8fafc;
+    --bg-detail: #edf2f7;
+    --border-color: #e2e8f0;
+    --border-input: #cbd5e0;
+    --text-title: #1a1a1a;
+    --text-main: #2d3748;
+    --text-label: #4a5568;
+    --text-unit: #718096;
+    --accent-primary: #3182ce;
+    --accent-hover: #2b6cb0;
+    --accent-highlight: #2b6cb0;
+    --accent-danger: #e53e3e;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    --focus-ring: rgba(49, 130, 206, 0.15);
+
+    background: var(--bg-card);
     padding: 28px;
     border-radius: 16px;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
-    border: 1px solid #e2e8f0;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border-color);
     width: 100%;
     max-width: 440px;
     margin: 20px auto;
     box-sizing: border-box;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: var(--text-main);
+    transition: background-color 0.2s, border-color 0.2s;
   }
+
+  /* 다크모드 자동 감지 및 색상 반전 */
+  @media (prefers-color-scheme: dark) {
+    .rp-calc-container {
+      --bg-card: #1e293b;
+      --bg-input: #0f172a;
+      --bg-result: #162032;
+      --bg-detail: #0f172a;
+      --border-color: #334155;
+      --border-input: #475569;
+      --text-title: #f8fafc;
+      --text-main: #e2e8f0;
+      --text-label: #cbd5e1;
+      --text-unit: #94a3b8;
+      --accent-primary: #3b82f6;
+      --accent-hover: #2563eb;
+      --accent-highlight: #60a5fa;
+      --accent-danger: #f87171;
+      --shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+      --focus-ring: rgba(59, 130, 246, 0.25);
+      color-scheme: dark;
+    }
+  }
+
   .rp-calc-container h3 {
     margin-top: 0;
     margin-bottom: 20px;
     font-size: 20px;
-    color: #1a1a1a;
+    color: var(--text-title);
     text-align: center;
   }
   .rp-input-group {
@@ -31,7 +75,7 @@ permalink: /calculator/
     display: block;
     font-size: 14px;
     font-weight: 600;
-    color: #4a5568;
+    color: var(--text-label);
     margin-bottom: 6px;
   }
   .rp-input-wrapper {
@@ -43,24 +87,24 @@ permalink: /calculator/
     width: 100%;
     padding: 12px 40px 12px 14px;
     font-size: 16px;
-    border: 1px solid #cbd5e0;
+    border: 1px solid var(--border-input);
     border-radius: 8px;
     box-sizing: border-box;
     text-align: right;
     font-weight: 600;
-    color: #2d3748;
-    background: #fff;
+    color: var(--text-main);
+    background: var(--bg-input);
   }
   .rp-input-wrapper input:focus {
     outline: none;
-    border-color: #3182ce;
-    box-shadow: 0 0 0 3px rgba(49, 130, 206, 0.15);
+    border-color: var(--accent-primary);
+    box-shadow: 0 0 0 3px var(--focus-ring);
   }
   .rp-unit {
     position: absolute;
     right: 14px;
     font-size: 14px;
-    color: #718096;
+    color: var(--text-unit);
     pointer-events: none;
   }
   .rp-calc-btn {
@@ -69,7 +113,7 @@ permalink: /calculator/
     font-size: 16px;
     font-weight: 700;
     color: #ffffff;
-    background-color: #3182ce;
+    background-color: var(--accent-primary);
     border: none;
     border-radius: 8px;
     cursor: pointer;
@@ -77,13 +121,13 @@ permalink: /calculator/
     transition: background-color 0.2s;
   }
   .rp-calc-btn:hover {
-    background-color: #2b6cb0;
+    background-color: var(--accent-hover);
   }
   .rp-result-box {
     margin-top: 24px;
     padding: 20px;
-    background-color: #f8fafc;
-    border: 1px solid #e2e8f0;
+    background-color: var(--bg-result);
+    border: 1px solid var(--border-color);
     border-radius: 12px;
     display: none;
   }
@@ -93,34 +137,41 @@ permalink: /calculator/
     align-items: center;
     margin-bottom: 12px;
     font-size: 14px;
-    color: #4a5568;
+    color: var(--text-label);
+  }
+  .rp-result-row strong {
+    color: var(--text-title);
   }
   .rp-result-row:last-child {
     margin-bottom: 0;
   }
   .rp-result-row.highlight {
     padding-top: 12px;
-    border-top: 1px dashed #cbd5e0;
+    border-top: 1px dashed var(--border-input);
     font-size: 16px;
     font-weight: 700;
-    color: #1a202c;
+    color: var(--text-title);
   }
   .rp-val-primary {
-    color: #2b6cb0;
+    color: var(--accent-highlight);
     font-size: 18px;
   }
   .rp-val-muted {
-    color: #e53e3e;
+    color: var(--accent-danger);
     font-weight: 600;
   }
   .rp-detail-box {
     margin-top: 14px;
     padding: 12px;
-    background-color: #edf2f7;
+    background-color: var(--bg-detail);
+    border: 1px solid var(--border-color);
     border-radius: 8px;
     font-size: 13px;
-    color: #2d3748;
+    color: var(--text-main);
     line-height: 1.6;
+  }
+  .rp-detail-box strong {
+    color: var(--text-title);
   }
 </style>
 
@@ -235,3 +286,4 @@ permalink: /calculator/
     document.getElementById('resultBox').style.display = 'block';
   }
 </script>
+
