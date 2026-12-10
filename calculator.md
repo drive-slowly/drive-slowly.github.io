@@ -5,28 +5,44 @@ permalink: /calculator/
 ---
 
 <style>
-  /* 기본 라이트모드 색상 변수 */
- 
-    .rp-calc-container {
-      --bg-card: #1e293b;
-      --bg-input: #0f172a;
-      --bg-result: #162032;
-      --bg-detail: #0f172a;
-      --border-color: #334155;
-      --border-input: #475569;
-      --text-title: #f8fafc;
-      --text-main: #e2e8f0;
-      --text-label: #cbd5e1;
-      --text-unit: #94a3b8;
-      --accent-primary: #3b82f6;
-      --accent-hover: #2563eb;
-      --accent-highlight: #60a5fa;
-      --accent-danger: #f87171;
-      --shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
-      --focus-ring: rgba(59, 130, 246, 0.25);
-      color-scheme: dark;
-    }
-  
+  /* 페이지 전체 배경도 어둡게 고정 (눈부심 방지) */
+  body {
+    background-color: #0f172a !important;
+    color: #e2e8f0;
+  }
+
+  /* 항상 다크모드 색상 변수 적용 */
+  .rp-calc-container {
+    --bg-card: #1e293b;
+    --bg-input: #0f172a;
+    --bg-result: #162032;
+    --bg-detail: #0f172a;
+    --border-color: #334155;
+    --border-input: #475569;
+    --text-title: #f8fafc;
+    --text-main: #e2e8f0;
+    --text-label: #cbd5e1;
+    --text-unit: #94a3b8;
+    --accent-primary: #3b82f6;
+    --accent-hover: #2563eb;
+    --accent-highlight: #60a5fa;
+    --accent-danger: #f87171;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    --focus-ring: rgba(59, 130, 246, 0.25);
+    color-scheme: dark;
+
+    background: var(--bg-card);
+    padding: 28px;
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border-color);
+    width: 100%;
+    max-width: 440px;
+    margin: 20px auto;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: var(--text-main);
+  }
 
   .rp-calc-container h3 {
     margin-top: 0;
@@ -253,4 +269,3 @@ permalink: /calculator/
     document.getElementById('resultBox').style.display = 'block';
   }
 </script>
-
