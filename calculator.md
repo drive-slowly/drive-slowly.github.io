@@ -319,6 +319,14 @@ permalink: /calculator/
     input.focus();
   }
 
+  // 예수금 빠른 단위 추가 함수
+  function addDeposit(amount) {
+    const input = document.getElementById('deposit');
+    const current = Number(input.value.replace(/[^0-9]/g, '')) || 0;
+    input.value = (current + amount).toLocaleString('ko-KR');
+    toggleClearBtn('deposit');
+  }
+
   function calculateRP() {
     const deposit = Number(document.getElementById('deposit').value.replace(/,/g, ''));
     const ratePercent = Number(document.getElementById('rate').value);
