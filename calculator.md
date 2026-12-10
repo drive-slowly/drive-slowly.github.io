@@ -6,40 +6,7 @@ permalink: /calculator/
 
 <style>
   /* 기본 라이트모드 색상 변수 */
-  .rp-calc-container {
-    --bg-card: #ffffff;
-    --bg-input: #ffffff;
-    --bg-result: #f8fafc;
-    --bg-detail: #edf2f7;
-    --border-color: #e2e8f0;
-    --border-input: #cbd5e0;
-    --text-title: #1a1a1a;
-    --text-main: #2d3748;
-    --text-label: #4a5568;
-    --text-unit: #718096;
-    --accent-primary: #3182ce;
-    --accent-hover: #2b6cb0;
-    --accent-highlight: #2b6cb0;
-    --accent-danger: #e53e3e;
-    --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
-    --focus-ring: rgba(49, 130, 206, 0.15);
-
-    background: var(--bg-card);
-    padding: 28px;
-    border-radius: 16px;
-    box-shadow: var(--shadow);
-    border: 1px solid var(--border-color);
-    width: 100%;
-    max-width: 440px;
-    margin: 20px auto;
-    box-sizing: border-box;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    color: var(--text-main);
-    transition: background-color 0.2s, border-color 0.2s;
-  }
-
-  /* 다크모드 자동 감지 및 색상 반전 */
-  @media (prefers-color-scheme: dark) {
+ 
     .rp-calc-container {
       --bg-card: #1e293b;
       --bg-input: #0f172a;
@@ -59,7 +26,7 @@ permalink: /calculator/
       --focus-ring: rgba(59, 130, 246, 0.25);
       color-scheme: dark;
     }
-  }
+  
 
   .rp-calc-container h3 {
     margin-top: 0;
