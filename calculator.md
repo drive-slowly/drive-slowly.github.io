@@ -249,8 +249,7 @@ permalink: /calculator/
       <button type="button" class="rp-quick-btn" onclick="addDeposit(5000000)">+500만</button>
       <button type="button" class="rp-quick-btn reset" onclick="clearInput('deposit')">초기화</button>
     </div>
-  </div>
-
+  
   <div class="rp-input-group">
     <label for="rate">연 이율</label>
     <div class="rp-input-wrapper">
