@@ -125,6 +125,40 @@ permalink: /calculator/
     color: var(--text-unit);
     pointer-events: none;
   }
+
+    /* 금액 빠른 추가 버튼 그룹 */
+  .rp-quick-btns {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 6px;
+    margin-top: 8px;
+  }
+  .rp-quick-btn {
+    padding: 7px 4px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-label);
+    background-color: var(--bg-input);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+  }
+  .rp-quick-btn:hover {
+    background-color: #26354d;
+    border-color: var(--border-input);
+    color: #ffffff;
+  }
+  .rp-quick-btn:active {
+    transform: scale(0.97);
+  }
+  .rp-quick-btn.reset {
+    color: var(--accent-danger);
+  }
+  .rp-quick-btn.reset:hover {
+    background-color: rgba(248, 113, 113, 0.12);
+    border-color: rgba(248, 113, 113, 0.4);
+  }
   .rp-calc-btn {
     width: 100%;
     padding: 14px;
@@ -202,9 +236,18 @@ permalink: /calculator/
   <div class="rp-input-group">
     <label for="deposit">예수금</label>
     <div class="rp-input-wrapper">
-      <input type="text" id="deposit" inputmode="numeric" value="1,820,000" oninput="formatNumber(this); toggleClearBtn('deposit')">
+      <input type="text" id="deposit" inputmode="numeric" value="2,000,000" oninput="formatNumber(this); toggleClearBtn('deposit')">
       <button type="button" class="rp-clear-btn" id="clear-deposit" onclick="clearInput('deposit')" aria-label="예수금 지우기">×</button>
       <span class="rp-unit">원</span>
+    </div>
+  </div>
+    <!-- 금액 빠른 추가 버튼 -->
+    <div class="rp-quick-btns">
+      <button type="button" class="rp-quick-btn" onclick="addDeposit(100000)">+10만</button>
+      <button type="button" class="rp-quick-btn" onclick="addDeposit(500000)">+50만</button>
+      <button type="button" class="rp-quick-btn" onclick="addDeposit(1000000)">+100만</button>
+      <button type="button" class="rp-quick-btn" onclick="addDeposit(5000000)">+500만</button>
+      <button type="button" class="rp-quick-btn reset" onclick="clearInput('deposit')">초기화</button>
     </div>
   </div>
 
