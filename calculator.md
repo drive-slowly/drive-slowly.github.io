@@ -5,13 +5,13 @@ permalink: /calculator/
 ---
 
 <style>
-  /* 페이지 전체 배경도 어둡게 고정 (눈부심 방지) */
+  /* 페이지 전체 배경 어둡게 고정 */
   body {
     background-color: #0f172a !important;
     color: #e2e8f0;
   }
 
-  /* 항상 다크모드 색상 변수 적용 */
+  /* 다크모드 고정 변수 */
   .rp-calc-container {
     --bg-card: #1e293b;
     --bg-input: #0f172a;
@@ -25,7 +25,7 @@ permalink: /calculator/
     --text-unit: #94a3b8;
     --accent-primary: #3b82f6;
     --accent-hover: #2563eb;
-    --accent-highlight: #60a5fa;
+    --accent-highlight: #7dd3fc;
     --accent-danger: #f87171;
     --shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
     --focus-ring: rgba(59, 130, 246, 0.25);
@@ -66,9 +66,10 @@ permalink: /calculator/
     display: flex;
     align-items: center;
   }
+  /* X 버튼 공간 확보를 위해 오른쪽 여백(padding-right)을 64px로 늘림 */
   .rp-input-wrapper input {
     width: 100%;
-    padding: 12px 40px 12px 14px;
+    padding: 12px 64px 12px 14px;
     font-size: 16px;
     border: 1px solid var(--border-input);
     border-radius: 8px;
@@ -83,6 +84,40 @@ permalink: /calculator/
     border-color: var(--accent-primary);
     box-shadow: 0 0 0 3px var(--focus-ring);
   }
+  /* number 타입 기본 화살표(스피너) 숨김 처리 (깔끔한 UI 유지) */
+  .rp-input-wrapper input::-webkit-outer-spin-button,
+  .rp-input-wrapper input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  .rp-input-wrapper input[type=number] {
+    -moz-appearance: textfield;
+  }
+
+  /* X 삭제 버튼 스타일 */
+  .rp-clear-btn {
+    position: absolute;
+    right: 36px; /* 단위('원', '%', '일') 바로 왼쪽에 배치 */
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: none;
+    background-color: #334155;
+    color: #cbd5e1;
+    font-size: 13px;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0;
+    transition: background-color 0.15s, color 0.15s;
+  }
+  .rp-clear-btn:hover {
+    background-color: #475569;
+    color: #ffffff;
+  }
+
   .rp-unit {
     position: absolute;
     right: 14px;
@@ -109,8 +144,8 @@ permalink: /calculator/
   .rp-result-box {
     margin-top: 24px;
     padding: 20px;
-    background-color: #162032 !important; /* 배경색 어둡게 강제 고정 */
-    border: 1px solid #334155 !important;
+    background-color: var(--bg-result) !important;
+    border: 1px solid var(--border-color) !important;
     border-radius: 12px;
     display: none;
   }
@@ -128,17 +163,19 @@ permalink: /calculator/
   .rp-result-row:last-child {
     margin-bottom: 0;
   }
+  /* Jekyll .highlight 클래스 충돌 방지 */
   .rp-result-row.rp-highlight {
     padding-top: 12px;
     border-top: 1px dashed var(--border-input);
     font-size: 16px;
     font-weight: 700;
     color: var(--text-title);
-    background-color: transparent !important; /* 배경색 투명 강제 */
+    background-color: transparent !important;
   }
   .rp-val-primary {
     color: var(--accent-highlight);
     font-size: 18px;
+    font-weight: 600;
   }
   .rp-val-muted {
     color: var(--accent-danger);
@@ -147,11 +184,11 @@ permalink: /calculator/
   .rp-detail-box {
     margin-top: 14px;
     padding: 12px;
-    background-color: #0f172a !important; /* 상세 요약 박스도 어둡게 강제 고정 */
-    border: 1px solid #334155 !important;
+    background-color: var(--bg-detail) !important;
+    border: 1px solid var(--border-color) !important;
     border-radius: 8px;
     font-size: 13px;
-    color: #e2e8f0 !important;
+    color: var(--text-main) !important;
     line-height: 1.6;
   }
   .rp-detail-box strong {
@@ -165,7 +202,8 @@ permalink: /calculator/
   <div class="rp-input-group">
     <label for="deposit">예수금</label>
     <div class="rp-input-wrapper">
-      <input type="text" id="deposit" value="1,820,000" oninput="formatNumber(this)">
+      <input type="text" id="deposit" inputmode="numeric" value="1,820,000" oninput="formatNumber(this); toggleClearBtn('deposit')">
+      <button type="button" class="rp-clear-btn" id="clear-deposit" onclick="clearInput('deposit')" aria-label="예수금 지우기">×</button>
       <span class="rp-unit">원</span>
     </div>
   </div>
@@ -173,7 +211,8 @@ permalink: /calculator/
   <div class="rp-input-group">
     <label for="rate">연 이율</label>
     <div class="rp-input-wrapper">
-      <input type="number" id="rate" step="0.01" value="3.25">
+      <input type="number" id="rate" inputmode="decimal" step="0.01" value="3.25" oninput="toggleClearBtn('rate')">
+      <button type="button" class="rp-clear-btn" id="clear-rate" onclick="clearInput('rate')" aria-label="연 이율 지우기">×</button>
       <span class="rp-unit">%</span>
     </div>
   </div>
@@ -181,7 +220,8 @@ permalink: /calculator/
   <div class="rp-input-group">
     <label for="days">경과 날짜수</label>
     <div class="rp-input-wrapper">
-      <input type="number" id="days" value="1">
+      <input type="number" id="days" inputmode="numeric" value="1" oninput="toggleClearBtn('days')">
+      <button type="button" class="rp-clear-btn" id="clear-days" onclick="clearInput('days')" aria-label="경과 날짜수 지우기">×</button>
       <span class="rp-unit">일</span>
     </div>
   </div>
@@ -218,6 +258,23 @@ permalink: /calculator/
   function formatNumber(input) {
     let val = input.value.replace(/[^0-9]/g, '');
     input.value = val ? Number(val).toLocaleString('ko-KR') : '';
+  }
+
+  // 입력값 유무에 따라 X 버튼 표시/숨김
+  function toggleClearBtn(inputId) {
+    const input = document.getElementById(inputId);
+    const btn = document.getElementById('clear-' + inputId);
+    if (btn) {
+      btn.style.display = input.value.length > 0 ? 'flex' : 'none';
+    }
+  }
+
+  // X 버튼 클릭 시 입력창 비우고 포커스 이동
+  function clearInput(inputId) {
+    const input = document.getElementById(inputId);
+    input.value = '';
+    toggleClearBtn(inputId);
+    input.focus();
   }
 
   function calculateRP() {
