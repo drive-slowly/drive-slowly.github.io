@@ -1,3 +1,17 @@
+- record_date: "2026-12-01"
+  payment_date: "2026-12-15"
+  ticker: "KO"
+  name: "코카콜라"
+  account_type: "일반"
+  securities: "삼성증권"
+  currency: "USD"
+  shares: 0.198733           #기준일 보유 주식 수
+  distribution_per_share: 0.53 #주당 배당금
+  dividends: 0.11       # 세전 배당금
+  tax_income: 0.01       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 0.10     # 세후 배당금
+
 - record_date: "2026-12-09"
   payment_date: "2026-12-15"
   ticker: "SCHD"
