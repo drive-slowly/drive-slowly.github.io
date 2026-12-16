@@ -1,5 +1,19 @@
 - record_date: "2026-12-15"
   payment_date: "2026-12-16"
+  ticker: "0026S0"
+  name: "1Q 미국S&P500"
+  account_type: "연금저축"
+  securities: "미래에셋증권"
+  currency: "KRW"
+  shares: 13           #기준일 보유 주식 수
+  distribution_per_share: 27 #주당 배당금
+  dividends: 351       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 351     # 세후 배당금 
+
+- record_date: "2026-12-15"
+  payment_date: "2026-12-16"
   ticker: "0105E0"
   name: "SOL 코리아고배당"
   account_type: "ISA"
