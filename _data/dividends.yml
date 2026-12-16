@@ -1,3 +1,17 @@
+- record_date: "2026-12-15"
+  payment_date: "2026-12-16"
+  ticker: "0105E0"
+  name: "SOL 코리아고배당"
+  account_type: "ISA"
+  securities: "KB증권"
+  currency: "KRW"
+  shares: 144           #기준일 보유 주식 수
+  distribution_per_share: 60 #주당 배당금
+  dividends: 8640       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 8640     # 세후 배당금
+
 - record_date: "2026-12-01"
   payment_date: "2026-12-15"
   ticker: "KO"
