@@ -1,3 +1,31 @@
+- record_date: "2026-12-11"
+  payment_date: "2026-12-16"
+  ticker: "SPYM"
+  name: "SPDR Portfolio S&P 500 ETF"
+  account_type: "일반"
+  securities: "메리츠증권"
+  currency: "USD"
+  shares: 203           #기준일 보유 주식 수
+  distribution_per_share: 0.316142 #주당 배당금
+  dividends: 64.18       # 세전 배당금
+  tax_income: 9.63       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 54.55     # 세후 배당금
+
+- record_date: "2026-12-11"
+  payment_date: "2026-12-16"
+  ticker: "SPYM"
+  name: "SPDR Portfolio S&P 500 ETF"
+  account_type: "일반"
+  securities: "삼성증권"
+  currency: "USD"
+  shares: 0.613299           #기준일 보유 주식 수
+  distribution_per_share: 0.316142 #주당 배당금
+  dividends: 0.20       # 세전 배당금
+  tax_income: 0.03       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 0.17     # 세후 배당금
+
 - record_date: "2026-12-15"
   payment_date: "2026-12-16"
   ticker: "0026S0"
