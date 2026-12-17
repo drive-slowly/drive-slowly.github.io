@@ -1,3 +1,31 @@
+- record_date: "2026-12-15"
+  payment_date: "2026-12-17"
+  ticker: "0094M0"
+  name: "RISE 코리아밸류업위클리고정커버드콜"
+  account_type: "일반"
+  securities: "하나증권"
+  currency: "KRW"
+  shares: 306           #기준일 보유 주식 수
+  distribution_per_share: 410 #주당 배당금
+  dividends: 125460       # 세전 배당금
+  tax_income: 1120       # 배당소득세
+  tax_local: 110        # 주민세
+  net_received: 124230     # 세후 배당금
+
+- record_date: "2026-12-15"
+  payment_date: "2026-12-17"
+  ticker: "0094M0"
+  name: "RISE 코리아밸류업위클리고정커버드콜"
+  account_type: "일반"
+  securities: "KB증권"
+  currency: "KRW"
+  shares: 76           #기준일 보유 주식 수
+  distribution_per_share: 410 #주당 배당금
+  dividends: 31920       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 31920     # 세후 배당금
+
 - record_date: "2026-12-11"
   payment_date: "2026-12-16"
   ticker: "SPYM"
