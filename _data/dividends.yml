@@ -1,3 +1,17 @@
+- record_date: "2026-09-30"
+  payment_date: "2026-12-18"
+  ticker: "MUFG"
+  name: "미쓰비시 UFJ 파이낸셜 그룹"
+  account_type: "일반"
+  securities: "메리츠증권"
+  currency: "USD"
+  shares: 300           #기준일 보유 주식 수
+  distribution_per_share: 0.298766 #주당 배당금
+  dividends: 89.63       # 세전 배당금
+  tax_income: 13.73       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 75.90     # 세후 배당금
+
 - record_date: "2026-12-15"
   payment_date: "2026-12-17"
   ticker: "0094M0"
