@@ -1,3 +1,45 @@
+- record_date: "2026-12-21"
+  payment_date: "2026-12-23"
+  ticker: "VNQ"
+  name: "Vanguard 부동산 ETF"
+  account_type: "일반"
+  securities: "신한투자증권"
+  currency: "USD"
+  shares: 0.01           #기준일 보유 주식 수
+  distribution_per_share: 0.7949 #주당 배당금
+  dividends: 0.01       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 0.01     # 세후 배당금
+
+- record_date: "2026-12-21"
+  payment_date: "2026-12-23"
+  ticker: "SPYG"
+  name: "SPDR Portfolio S&P 500 성장 ETF"
+  account_type: "일반"
+  securities: "메리츠증권"
+  currency: "USD"
+  shares: 57           #기준일 보유 주식 수
+  distribution_per_share: 0.16377 #주당 배당금
+  dividends: 9.33       # 세전 배당금
+  tax_income: 1.40       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 7.93     # 세후 배당금
+
+- record_date: "2026-12-21"
+  payment_date: "2026-12-23"
+  ticker: "SPYD"
+  name: "SPDR Portfolio S&P 500 고배당 ETF"
+  account_type: "일반"
+  securities: "신한투자증권"
+  currency: "USD"
+  shares: 0.04           #기준일 보유 주식 수
+  distribution_per_share: 0.655173 #주당 배당금
+  dividends: 0.03       # 세전 배당금
+  tax_income: 0       # 배당소득세
+  tax_local: 0        # 주민세
+  net_received: 0.03     # 세후 배당금
+
 - record_date: "2026-09-30"
   payment_date: "2026-12-18"
   ticker: "MUFG"
